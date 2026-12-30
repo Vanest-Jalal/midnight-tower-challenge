@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --wine: #3f1521;
+  --ruby: #700018;
+  --olive: #7d7f2e;
+  --forest: #19281c;
+  --pink: #b95f7d;
+  --cream: #f8efdf;
+  --champagne: #e5d3a3;
+}
+
+body {
+  margin: 0;
+  background: var(--wine);
+  color: var(--cream);
+  min-height: 100vh;
+}
+
+.serif {
+  font-family: inherit;
+}
+
+.gold {
+  color: var(--champagne);
+}
+
+h2,
+h3 {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+}
+
+.panel {
+  background: var(--forest);
+  border: none;
+  border-radius: 0;
+}
+
+form.panel {
+  background: var(--forest);
+}
+
+section.panel {
+  background: var(--ruby);
+}
+
+input {
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: 1px solid #e5d3a350 !important;
+}
+
+button,
+select {
+  border-radius: 0 !important;
+}
+
+button {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button[type="submit"] {
+  background: #7d7f2e;
+  color: white;
+}
+
+form button[type="submit"]:hover {
+  background: #96983d;
+}
+
+input:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--pink);
+  color: white;
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.arrive {
+  animation: arrive 0.45s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrive {
+    animation: none;
+  }
+}
